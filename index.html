@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <title>Boutaba Mu'taz billah (@Boutaba-Mutazbillah)</title>
-  <meta name="description" content="Boutaba Mu'taz billah from Algeria. Pure empirical observer of systems architecture  exploring raw machine behavior from silicon physics and x86/x64 registers down to Windows kernel internals (Ring 3 to Ring 0).">
-  <meta name="keywords" content="Butaba Mu'taz billah, Butaba-Mutazbillah, معتز بالله بوطابة, x86 assembly, x64 assembly, Windows Internals, Hardware Telemetry, Low-Level Architecture, Algeria">
+  <meta name="description" content="Boutaba Mu'taz billah from Algeria. Curious about what happens inside computers—exploring x86-64 assembly, Windows internals, and hardware from first principles.">
+  <meta name="keywords" content="Butaba Mu'taz billah, Butaba-Mutazbillah, معتز بالله بوطابة, x86 assembly, x64 assembly, Windows Internals, Low-Level Architecture, Algeria">
   <meta name="author" content="Butaba Mu'taz billah">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://boutaba-mutazbillah.github.io/">
@@ -16,7 +16,6 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Butaba Mu'taz billah",
-    "jobTitle": "Independent Systems Observer",
     "url": "https://boutaba-mutazbillah.github.io/",
     "sameAs": [
       "https://github.com/Boutaba-Mutazbillah",
@@ -83,25 +82,28 @@
 <body>
 
   <h1>Boutaba Mu'taz billah (@Boutaba-Mutazbillah)</h1>
-  <p class="subtitle">Independent Systems &amp; Hardware Observer | Algeria (UTC +01:00)</p>
+  <p class="subtitle">Algeria (UTC +01:00)</p>
   <hr>
 
   <h2>About</h2>
   <p>
-    Pure empirical observer of machine behavior from first principles  tracing how hardware and software interact from silicon crystal physics and <code>x86/x64</code> CPU registers down to Windows kernel internals (<code>Ring 3</code> to <code>Ring 0</code>). Neither offensive nor defensive purely driven by scientific curiosity.
+    Curious about what happens inside computers. When I find something I don't understand, I take it apart and write it down. I explore how hardware and software interact—from silicon physics and <code>x86-64</code> CPU registers up to Windows internals.
   </p>
-
-  <h2>Methodology</h2>
   <p>
-    Observing system layers directly without heavy abstractions or pre built libraries. Pure <code>x86/x64</code> assembly (NASM) and native PowerShell are written strictly as lightweight, temporary probes when needed to bypass an obstacle and uncover raw internal data.
+    These are my learning notes, not original research. Many things here are already known; I just wanted to understand them myself.
   </p>
 
-  <h2>Field Observations &amp; Probes</h2>
+  <h2>Approach</h2>
+  <p>
+    I prefer inspecting system behavior directly using lightweight, native tools. I write small <code>x86-64</code> assembly (NASM) tests and native PowerShell scripts only as practical tools to get past an obstacle and see raw internal data.
+  </p>
+
+  <h2>Learning Notes &amp; Experiments</h2>
   <ul>
-    <li><strong>Windows Object Manager &amp; Kernel Namespace:</strong> Walking root objects (<code>\SystemRoot</code>, <code>\DosDevices</code>, <code>ALPC</code> ports) and inspecting permanent kernel sections such as <code>\KnownDlls\ntdll.dll</code> via WinObj.</li>
-    <li><strong>UserAssist Binary Structure &amp; ROT13 Probe:</strong> Dissecting the 72-byte <code>REG_BINARY</code> structure (run counts, focus switches, execution time) paired with a lightweight Notepad++ PowerShell script (<code>npp-rot13-decoder</code>) to decode ROT13 entries.</li>
-    <li><strong>CPU Cycle &amp; L1 Cache Telemetry (rdtsc-test):</strong> Micro x86 assembly probe utilizing the <code>RDTSC</code> instruction to measure raw clock cycles and L1 cache latency.</li>
-    <li><strong>Silicon &amp; Semiconductor Foundations:</strong> Studying diamond cubic crystal lattices, covalent bonding, and n-type doping to connect physical electron flow with logic execution.</li>
+    <li><strong>Windows Object Manager Namespace:</strong> Walking root objects (<code>\SystemRoot</code>, <code>\DosDevices</code>, <code>ALPC</code> ports) and inspecting the permanent kernel Section object backing <code>\KnownDlls\ntdll.dll</code> via WinObj.</li>
+    <li><strong>UserAssist Binary Structure &amp; ROT13:</strong> Inspecting the 72-byte <code>REG_BINARY</code> structure (run counts, focus switches, focus time) paired with a lightweight Notepad++ PowerShell script (<code>npp-rot13-decoder</code>) to deobfuscate ROT13 value names.</li>
+    <li><strong>CPU Cycle &amp; Cache Measurement (rdtsc-test):</strong> A small x86 assembly experiment using the <code>RDTSC</code> instruction to observe clock cycles and L1 cache behavior.</li>
+    <li><strong>Silicon &amp; Semiconductor Basics:</strong> Studying diamond cubic crystal lattices, covalent bonding, and n-type doping to connect physical electron flow with logic gates.</li>
   </ul>
 
   <hr>
